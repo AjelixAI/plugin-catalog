@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AjelixCode plugin catalog",
+  "type": "object",
+  "required": ["plugins"],
+  "properties": {
+    "plugins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "source"],
+        "properties": {
+          "name": { "type": "string", "pattern": "^[A-Za-z0-9._-]{1,64}$" },
+          "displayName": { "type": "string" },
+          "description": { "type": "string" },
+          "version": { "type": "string" },
+          "author": { "type": "string" },
+          "license": { "type": "string" },
+          "homepage": { "type": "string" },
+          "category": { "type": "string" },
+          "keywords": { "type": "array", "items": { "type": "string" } },
+          "source": { "type": "string", "minLength": 1 },
+          "subdirectory": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "./catalog.schema.json",
+  "plugins": [
+    {
+      "name": "remotion",
+      "displayName": "Remotion",
+      "description": "Programmatic video in React — compositions, animations, audio, captions and rendering.",
+      "version": "4.0.548",
+      "author": "Remotion",
+      "license": "MIT",
+      "homepage": "https://www.remotion.dev",
+      "category": "Media",
+      "keywords": ["video", "react", "animation", "rendering"],
+      "source": "remotion-dev/claude-code-plugin"
+    }
+  ]
+}
